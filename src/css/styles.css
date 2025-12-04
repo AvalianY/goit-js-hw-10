@@ -5,14 +5,52 @@
   |============================
 */
 /* Common styles */
-@import url('./reset.css');
-@import url('./base.css');
-@import url('./container.css');
-@import url('./animations.css');
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
 
-/* Sections style */
-@import url('./header.css');
-@import url('./vite-promo.css');
-@import url('./badges.css');
-@import url('./back-link.css');
-@import url('./footer.css');
+.picker-container {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.picker-container >* {
+  font-size: 36px;
+  padding: 8px 16px;
+}
+
+.timer {
+  margin-top: 20px;
+  display: flex;
+  gap: 36px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.field .value {
+  font-size: 96px;
+}
+
+.field .label {
+  font-size: 24px;
+}
+
+.form {
+  margin-top: 20px;
+  font-size: 36px;
+}
+
+.form button {
+  display: block;
+  font-size: 24px;
+  margin: 20px auto 0;
+}
